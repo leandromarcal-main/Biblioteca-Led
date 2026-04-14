@@ -1,3 +1,16 @@
 {
-    
+    "name" : "LED",
+    "Version" : "1.0.0",
+    "description" : "Biblioteca para controle não bloqueante de LED com suporte a ligar, desligar, alternar, temporizacao e piscadas",
+    "keywords" : ["led", "arduino", "esp32", "non-blocking"],
+    "authors" : [
+        {
+            "name" : "Leandro Delavale Marçal",
+            "email": "leandro.marcal@edu.senai.br"
+        }
+    ],
+    "license" : "MIT",
+    "frameworks" : ["arduino"],
+    "plataforms" : ["*"],
+    "headers" : ["LED.h"]
 }
